@@ -4,3 +4,19 @@ data/
 *.pyc
 *.txt
 data
+
+# Python / Jupyter / OS junk
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large or binary data caches
+*.pkl
+*.zst
+
+# Final project: generated outputs (the notebook re-creates these) and working notes
+case-studies/final-project/figures/
+case-studies/final-project/tables/
+case-studies/final-project/build_log.md
+case-studies/cs4/cs4_decisions.md
